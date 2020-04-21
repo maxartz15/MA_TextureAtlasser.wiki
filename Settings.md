@@ -1,4 +1,4 @@
-# Settings
+# Atlas Editor Settings
 Settings are stored in the /Settings/MA_TextureAtlasserProSettings.asset. This is automatically created the first time the Atlas Editor window is opened.
 
 ![MA_TextureAtlasserSettings](https://maxartz15.com/wp-content/uploads/2020/04/MA_TextureAtlasserSettings.png)
